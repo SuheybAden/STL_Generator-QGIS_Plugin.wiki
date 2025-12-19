@@ -8,7 +8,7 @@ Once the plugin installation has finished, you can find the plugin as an icon in
 # Creating your first STL
 1. At the top navbar, go to "Raster" > "STLGenerator" > "Generate an STL File", which will open a new popup window.
 2. In the dropdown box under “Layer to Print”, select the layer that you want to make an STL out of.
-    a. If you followed the steps for preparing the DEM files above, select the one layer you have if you only had one DEM file or select the layer named “Merged” if you had to merge multiple files.
+> a. If you followed the steps for preparing the DEM files above, select the one layer you have if you only had one DEM file or select the layer named “Merged” if you had to merge multiple files.
 3. Next, go to the "Model Settings" section below and enter the Model Height and Base Thickness in millimeters
     a. Model Height refers to the distance between the highest and lowest point of the DEM. Increasing this value will lead to more exaggerated highs and lows on the model
     b. Base Thickness refers to the the distance between the lowest point of the DEM and the bottom of the model. Increasing this value will increase the thickness of the model without affecting the terrain on top of the model.
